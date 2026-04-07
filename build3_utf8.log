@@ -1,0 +1,65 @@
+﻿MSBuild version 17.14.40+3e7442088 for .NET Framework
+Build started 3/19/2026 1:02:45 AM.
+
+Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" on node 1 (default targets).
+ValidateSolutionConfiguration:
+  Building solution configuration "Release|Win32".
+Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (1) is building "C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (2) on node 1 (default targets).
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v150\Platforms\Win32\PlatformToolsets\v141_xp\Toolset.targets(39,5): warning MSB8051: Support for targeting Windows XP is deprecated and will not be present in future releases of Visual Studio. Please see https://go.microsoft.com/fwlink/?linkid=2023588 for more information. [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+InitializeBuildStatus:
+  Touching "Release\XPSender.tlog\unsuccessfulbuild".
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x86\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:classic /sdl /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _CONSOLE /D _USING_V110_SDK71_ /D _UNICODE /D UNICODE /Gm- /EHsc /MT /GS /Gy /fp:precise /permissive- /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Release\\" /Fd"Release\vc141.pdb" /Gd /TP /analyze- /FC /errorReport:queue main.cpp ThreadedSender.cpp
+  main.cpp
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\objbase.h(239): error C2760: syntax error: unexpected token 'identifier', expected 'type specifier' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  ThreadedSender.cpp
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\objbase.h(239): error C2760: syntax error: unexpected token 'identifier', expected 'type specifier' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(40): error C2065: 'IMAQ_IMAGE_U8': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(40): error C3861: 'imaqCreateImage': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(55): error C3861: 'imaqDispose': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(134): error C3861: 'imaqGetImageSize': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(164): error C2065: 'ImageInfo': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(164): error C2146: syntax error: missing ';' before identifier 'info' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(164): error C2065: 'info': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(165): error C2065: 'info': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(165): error C3861: 'imaqGetImageInfo': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(167): error C2065: 'info': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(168): error C2065: 'info': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(175): error C2589: '(': illegal token on right side of '::' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(175): error C2062: type 'unknown-type' unexpected [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(175): error C2059: syntax error: ')' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+Done Building Project "C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (default targets) -- FAILED.
+Done Building Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (default targets) -- FAILED.
+
+Build FAILED.
+
+"C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (default target) (1) ->
+"C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (default target) (2) ->
+(CheckWindowsSDK71A target) -> 
+  C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v150\Platforms\Win32\PlatformToolsets\v141_xp\Toolset.targets(39,5): warning MSB8051: Support for targeting Windows XP is deprecated and will not be present in future releases of Visual Studio. Please see https://go.microsoft.com/fwlink/?linkid=2023588 for more information. [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+
+
+"C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (default target) (1) ->
+"C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (default target) (2) ->
+(ClCompile target) -> 
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\objbase.h(239): error C2760: syntax error: unexpected token 'identifier', expected 'type specifier' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\objbase.h(239): error C2760: syntax error: unexpected token 'identifier', expected 'type specifier' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(40): error C2065: 'IMAQ_IMAGE_U8': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(40): error C3861: 'imaqCreateImage': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(55): error C3861: 'imaqDispose': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(134): error C3861: 'imaqGetImageSize': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(164): error C2065: 'ImageInfo': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(164): error C2146: syntax error: missing ';' before identifier 'info' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(164): error C2065: 'info': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(165): error C2065: 'info': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(165): error C3861: 'imaqGetImageInfo': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(167): error C2065: 'info': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(168): error C2065: 'info': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(175): error C2589: '(': illegal token on right side of '::' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(175): error C2062: type 'unknown-type' unexpected [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(175): error C2059: syntax error: ')' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+
+    1 Warning(s)
+    16 Error(s)
+
+Time Elapsed 00:00:04.85

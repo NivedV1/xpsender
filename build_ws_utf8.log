@@ -1,0 +1,44 @@
+﻿MSBuild version 17.14.40+3e7442088 for .NET Framework
+Build started 3/20/2026 9:44:12 PM.
+
+Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" on node 1 (Rebuild target(s)).
+ValidateSolutionConfiguration:
+  Building solution configuration "Release|Win32".
+Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (1) is building "C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (2) on node 1 (Rebuild target(s)).
+_PrepareForClean:
+  Deleting file "Release\XPSender.tlog\XPSender.lastbuildstate".
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v150\Microsoft.CppClean.targets(76,5): warning : Access to the path 'c:\users\nived\desktop\xp_send\release\xpsender.exe' is denied. [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v150\Platforms\Win32\PlatformToolsets\v141_xp\Toolset.targets(39,5): warning MSB8051: Support for targeting Windows XP is deprecated and will not be present in future releases of Visual Studio. Please see https://go.microsoft.com/fwlink/?linkid=2023588 for more information. [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+InitializeBuildStatus:
+  Touching "Release\XPSender.tlog\unsuccessfulbuild".
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x86\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:classic /sdl /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _CONSOLE /D _USING_V110_SDK71_ /D _UNICODE /D UNICODE /Gm- /EHsc /MT /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Release\\" /Fd"Release\vc141.pdb" /Gd /TP /analyze- /FC /errorReport:queue main.cpp ThreadedSender.cpp
+  main.cpp
+  ThreadedSender.cpp
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(459): error C2065: 'CLSID_NullRenderer': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+Done Building Project "C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (Rebuild target(s)) -- FAILED.
+Done Building Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (Rebuild target(s)) -- FAILED.
+
+Build FAILED.
+
+"C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (Rebuild target) (1) ->
+"C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (Rebuild target) (2) ->
+(CoreCppClean target) -> 
+  C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v150\Microsoft.CppClean.targets(76,5): warning : Access to the path 'c:\users\nived\desktop\xp_send\release\xpsender.exe' is denied. [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+
+
+"C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (Rebuild target) (1) ->
+"C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (Rebuild target) (2) ->
+(CheckWindowsSDK71A target) -> 
+  C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v150\Platforms\Win32\PlatformToolsets\v141_xp\Toolset.targets(39,5): warning MSB8051: Support for targeting Windows XP is deprecated and will not be present in future releases of Visual Studio. Please see https://go.microsoft.com/fwlink/?linkid=2023588 for more information. [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+
+
+"C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (Rebuild target) (1) ->
+"C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (Rebuild target) (2) ->
+(ClCompile target) -> 
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(459): error C2065: 'CLSID_NullRenderer': undeclared identifier [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+
+    2 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:03.46

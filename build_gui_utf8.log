@@ -1,0 +1,286 @@
+﻿**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.27
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x86'
+MSBuild version 17.14.40+3e7442088 for .NET Framework
+Build started 3/19/2026 9:55:58 PM.
+
+Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" on node 1 (default targets).
+ValidateSolutionConfiguration:
+  Building solution configuration "Release|Win32".
+Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (1) is building "C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (2) on node 1 (default targets).
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v150\Platforms\Win32\PlatformToolsets\v141_xp\Toolset.targets(39,5): warning MSB8051: Support for targeting Windows XP is deprecated and will not be present in future releases of Visual Studio. Please see https://go.microsoft.com/fwlink/?linkid=2023588 for more information. [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+InitializeBuildStatus:
+  Touching "Release\XPSender.tlog\unsuccessfulbuild".
+ClCompile:
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.16.27023\bin\HostX86\x86\CL.exe /c /Zi /nologo /W3 /WX- /diagnostics:classic /sdl /O2 /Oi /Oy- /GL /D WIN32 /D NDEBUG /D _CONSOLE /D _USING_V110_SDK71_ /D _UNICODE /D UNICODE /Gm- /EHsc /MT /GS /Gy /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Release\\" /Fd"Release\vc141.pdb" /Gd /TP /analyze- /FC /errorReport:queue main.cpp ThreadedSender.cpp
+  main.cpp
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(91): warning C4005: 'AF_IPX': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(460): note: see previous definition of 'AF_IPX'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(131): warning C4005: 'AF_MAX': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(479): note: see previous definition of 'AF_MAX'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(168): warning C4005: 'SO_DONTLINGER': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(402): note: see previous definition of 'SO_DONTLINGER'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(212): error C2011: 'sockaddr': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(1010): note: see declaration of 'sockaddr'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(390): error C2059: syntax error: 'constant' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(390): error C3805: 'constant': unexpected token, expected either '}' or a ',' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(524): warning C4005: 'IN_CLASSA': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(287): note: see previous definition of 'IN_CLASSA'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(530): warning C4005: 'IN_CLASSB': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(293): note: see previous definition of 'IN_CLASSB'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(536): warning C4005: 'IN_CLASSC': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(299): note: see previous definition of 'IN_CLASSC'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(547): warning C4005: 'INADDR_ANY': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(304): note: see previous definition of 'INADDR_ANY'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(549): warning C4005: 'INADDR_BROADCAST': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(306): note: see previous definition of 'INADDR_BROADCAST'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(583): error C2011: 'sockaddr_in': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(1014): note: see declaration of 'sockaddr_in'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(132): error C2011: 'fd_set': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(1022): note: see declaration of 'fd_set'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(167): warning C4005: 'FD_SET': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(102): note: see previous definition of 'FD_SET'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(176): error C2011: 'timeval': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(1038): note: see declaration of 'timeval'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(232): error C2011: 'hostent': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(1026): note: see declaration of 'hostent'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(245): error C2011: 'netent': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(180): note: see declaration of 'netent'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(252): error C2011: 'servent': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(1030): note: see declaration of 'servent'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(264): error C2011: 'protoent': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(1034): note: see declaration of 'protoent'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(360): error C2011: 'WSAData': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(322): note: see declaration of 'WSAData'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(458): error C2011: 'sockproto': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(494): note: see declaration of 'sockproto'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(500): error C2011: 'linger': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(1018): note: see declaration of 'linger'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(513): warning C4005: 'SOMAXCONN': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(544): note: see previous definition of 'SOMAXCONN'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(542): warning C4005: 'FD_READ': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(562): note: see previous definition of 'FD_READ'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(545): warning C4005: 'FD_WRITE': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(563): note: see previous definition of 'FD_WRITE'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(548): warning C4005: 'FD_OOB': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(564): note: see previous definition of 'FD_OOB'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(551): warning C4005: 'FD_ACCEPT': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(565): note: see previous definition of 'FD_ACCEPT'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(554): warning C4005: 'FD_CONNECT': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(566): note: see previous definition of 'FD_CONNECT'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(557): warning C4005: 'FD_CLOSE': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(567): note: see previous definition of 'FD_CLOSE'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1574): error C2375: 'accept': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(742): note: see declaration of 'accept'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1596): error C2375: 'bind': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(747): note: see declaration of 'bind'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1617): error C2375: 'closesocket': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(752): note: see declaration of 'closesocket'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1634): error C2375: 'connect': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(754): note: see declaration of 'connect'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1655): error C2375: 'ioctlsocket': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(759): note: see declaration of 'ioctlsocket'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1676): error C2375: 'getpeername': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(764): note: see declaration of 'getpeername'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1697): error C2375: 'getsockname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(769): note: see declaration of 'getsockname'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1718): error C2375: 'getsockopt': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(774): note: see declaration of 'getsockopt'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1743): error C2375: 'htonl': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(781): note: see declaration of 'htonl'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1760): error C2375: 'htons': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(783): note: see declaration of 'htons'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1778): error C2375: 'inet_addr': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(785): note: see declaration of 'inet_addr'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1795): error C2375: 'inet_ntoa': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(787): note: see declaration of 'inet_ntoa'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1812): error C2375: 'listen': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(789): note: see declaration of 'listen'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1831): error C2375: 'ntohl': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(793): note: see declaration of 'ntohl'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1848): error C2375: 'ntohs': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(795): note: see declaration of 'ntohs'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1865): error C2375: 'recv': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(797): note: see declaration of 'recv'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1888): error C2375: 'recvfrom': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(803): note: see declaration of 'recvfrom'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1915): error C2375: 'select': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(811): note: see declaration of 'select'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1940): error C2375: 'send': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(818): note: see declaration of 'send'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1963): error C2375: 'sendto': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(824): note: see declaration of 'sendto'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1990): error C2375: 'setsockopt': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(832): note: see declaration of 'setsockopt'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2015): error C2375: 'shutdown': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(839): note: see declaration of 'shutdown'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2035): error C2375: 'socket': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(843): note: see declaration of 'socket'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2059): error C2375: 'gethostbyaddr': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(850): note: see declaration of 'gethostbyaddr'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2081): error C2375: 'gethostbyname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(855): note: see declaration of 'gethostbyname'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2098): error C2375: 'gethostname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(857): note: see declaration of 'gethostname'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2118): error C2375: 'getservbyport': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(861): note: see declaration of 'getservbyport'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2138): error C2375: 'getservbyname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(865): note: see declaration of 'getservbyname'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2158): error C2375: 'getprotobynumber': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(869): note: see declaration of 'getprotobynumber'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2176): error C2375: 'getprotobyname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(871): note: see declaration of 'getprotobyname'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2197): error C2375: 'WSAStartup': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(875): note: see declaration of 'WSAStartup'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2217): error C2375: 'WSACleanup': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(879): note: see declaration of 'WSACleanup'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2234): error C2375: 'WSASetLastError': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(881): note: see declaration of 'WSASetLastError'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2251): error C2375: 'WSAGetLastError': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(883): note: see declaration of 'WSAGetLastError'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2268): error C2375: 'WSAIsBlocking': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(885): note: see declaration of 'WSAIsBlocking'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2285): error C2375: 'WSAUnhookBlockingHook': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(887): note: see declaration of 'WSAUnhookBlockingHook'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2302): error C2375: 'WSASetBlockingHook': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(889): note: see declaration of 'WSASetBlockingHook'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2319): error C2375: 'WSACancelBlockingCall': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(891): note: see declaration of 'WSACancelBlockingCall'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2336): error C2375: 'WSAAsyncGetServByName': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(893): note: see declaration of 'WSAAsyncGetServByName'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2363): error C2375: 'WSAAsyncGetServByPort': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(901): note: see declaration of 'WSAAsyncGetServByPort'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2390): error C2375: 'WSAAsyncGetProtoByName': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(909): note: see declaration of 'WSAAsyncGetProtoByName'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2415): error C2375: 'WSAAsyncGetProtoByNumber': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(916): note: see declaration of 'WSAAsyncGetProtoByNumber'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2440): error C2375: 'WSAAsyncGetHostByName': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(923): note: see declaration of 'WSAAsyncGetHostByName'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2465): error C2375: 'WSAAsyncGetHostByAddr': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(930): note: see declaration of 'WSAAsyncGetHostByAddr'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2494): error C2375: 'WSACancelAsyncRequest': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(939): note: see declaration of 'WSACancelAsyncRequest'
+c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2512): error C2375: 'WSAAsyncSelect': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock.h(941): note: see declaration of 'WSAAsyncSelect'
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.h(73): error C2079: 'ThreadedSender::m_destAddr' uses undefined struct 'sockaddr_in' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\main.cpp(65): error C3861: 'imaqSetWindowHandle': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  ThreadedSender.cpp
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(106): error C3861: 'IMAQdxSetAttributeF64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(108): error C3861: 'IMAQdxSetAttributeI64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(115): error C3861: 'IMAQdxGetAttributeF64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(118): error C3861: 'IMAQdxGetAttributeI64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(126): error C3861: 'IMAQdxSetAttributeF64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(128): error C3861: 'IMAQdxSetAttributeI64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(135): error C3861: 'IMAQdxGetAttributeF64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(138): error C3861: 'IMAQdxGetAttributeI64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+Done Building Project "C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (default targets) -- FAILED.
+Done Building Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (default targets) -- FAILED.
+
+Build FAILED.
+
+"C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (default target) (1) ->
+"C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (default target) (2) ->
+(CheckWindowsSDK71A target) -> 
+  C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v150\Platforms\Win32\PlatformToolsets\v141_xp\Toolset.targets(39,5): warning MSB8051: Support for targeting Windows XP is deprecated and will not be present in future releases of Visual Studio. Please see https://go.microsoft.com/fwlink/?linkid=2023588 for more information. [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+
+
+"C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (default target) (1) ->
+"C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (default target) (2) ->
+(ClCompile target) -> 
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(91): warning C4005: 'AF_IPX': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(131): warning C4005: 'AF_MAX': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(168): warning C4005: 'SO_DONTLINGER': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(524): warning C4005: 'IN_CLASSA': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(530): warning C4005: 'IN_CLASSB': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(536): warning C4005: 'IN_CLASSC': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(547): warning C4005: 'INADDR_ANY': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(549): warning C4005: 'INADDR_BROADCAST': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(167): warning C4005: 'FD_SET': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(513): warning C4005: 'SOMAXCONN': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(542): warning C4005: 'FD_READ': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(545): warning C4005: 'FD_WRITE': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(548): warning C4005: 'FD_OOB': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(551): warning C4005: 'FD_ACCEPT': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(554): warning C4005: 'FD_CONNECT': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(557): warning C4005: 'FD_CLOSE': macro redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+
+
+"C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (default target) (1) ->
+"C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (default target) (2) ->
+(ClCompile target) -> 
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(212): error C2011: 'sockaddr': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(390): error C2059: syntax error: 'constant' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(390): error C3805: 'constant': unexpected token, expected either '}' or a ',' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\ws2def.h(583): error C2011: 'sockaddr_in': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(132): error C2011: 'fd_set': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(176): error C2011: 'timeval': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(232): error C2011: 'hostent': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(245): error C2011: 'netent': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(252): error C2011: 'servent': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(264): error C2011: 'protoent': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(360): error C2011: 'WSAData': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(458): error C2011: 'sockproto': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(500): error C2011: 'linger': 'struct' type redefinition [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1574): error C2375: 'accept': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1596): error C2375: 'bind': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1617): error C2375: 'closesocket': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1634): error C2375: 'connect': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1655): error C2375: 'ioctlsocket': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1676): error C2375: 'getpeername': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1697): error C2375: 'getsockname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1718): error C2375: 'getsockopt': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1743): error C2375: 'htonl': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1760): error C2375: 'htons': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1778): error C2375: 'inet_addr': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1795): error C2375: 'inet_ntoa': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1812): error C2375: 'listen': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1831): error C2375: 'ntohl': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1848): error C2375: 'ntohs': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1865): error C2375: 'recv': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1888): error C2375: 'recvfrom': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1915): error C2375: 'select': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1940): error C2375: 'send': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1963): error C2375: 'sendto': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(1990): error C2375: 'setsockopt': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2015): error C2375: 'shutdown': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2035): error C2375: 'socket': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2059): error C2375: 'gethostbyaddr': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2081): error C2375: 'gethostbyname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2098): error C2375: 'gethostname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2118): error C2375: 'getservbyport': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2138): error C2375: 'getservbyname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2158): error C2375: 'getprotobynumber': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2176): error C2375: 'getprotobyname': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2197): error C2375: 'WSAStartup': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2217): error C2375: 'WSACleanup': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2234): error C2375: 'WSASetLastError': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2251): error C2375: 'WSAGetLastError': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2268): error C2375: 'WSAIsBlocking': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2285): error C2375: 'WSAUnhookBlockingHook': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2302): error C2375: 'WSASetBlockingHook': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2319): error C2375: 'WSACancelBlockingCall': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2336): error C2375: 'WSAAsyncGetServByName': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2363): error C2375: 'WSAAsyncGetServByPort': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2390): error C2375: 'WSAAsyncGetProtoByName': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2415): error C2375: 'WSAAsyncGetProtoByNumber': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2440): error C2375: 'WSAAsyncGetHostByName': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2465): error C2375: 'WSAAsyncGetHostByAddr': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2494): error C2375: 'WSACancelAsyncRequest': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\program files (x86)\microsoft sdks\windows\v7.1a\include\winsock2.h(2512): error C2375: 'WSAAsyncSelect': redefinition; different linkage [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.h(73): error C2079: 'ThreadedSender::m_destAddr' uses undefined struct 'sockaddr_in' [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\main.cpp(65): error C3861: 'imaqSetWindowHandle': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(106): error C3861: 'IMAQdxSetAttributeF64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(108): error C3861: 'IMAQdxSetAttributeI64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(115): error C3861: 'IMAQdxGetAttributeF64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(118): error C3861: 'IMAQdxGetAttributeI64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(126): error C3861: 'IMAQdxSetAttributeF64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(128): error C3861: 'IMAQdxSetAttributeI64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(135): error C3861: 'IMAQdxGetAttributeF64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+  c:\users\nived\desktop\xp_send\xpsender\threadedsender.cpp(138): error C3861: 'IMAQdxGetAttributeI64': identifier not found [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+
+    17 Warning(s)
+    69 Error(s)
+
+Time Elapsed 00:00:02.78

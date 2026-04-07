@@ -1,0 +1,22 @@
+﻿MSBuild version 17.14.40+3e7442088 for .NET Framework
+Build started 3/18/2026 11:50:04 PM.
+
+Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" on node 1 (default targets).
+ValidateSolutionConfiguration:
+  Building solution configuration "Release|Win32".
+Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (1) is building "C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (2) on node 1 (default targets).
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(463,5): error MSB8020: The build tools for v141_xp (Platform Toolset = 'v141_xp') cannot be found. To build using the v141_xp build tools, please install v141_xp build tools.  Alternatively, you may upgrade to the current Visual Studio tools by selecting the Project menu or right-click the solution, and then selecting "Retarget solution". [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+Done Building Project "C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (default targets) -- FAILED.
+Done Building Project "C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (default targets) -- FAILED.
+
+Build FAILED.
+
+"C:\Users\NIVED\Desktop\xp_send\XPSender.sln" (default target) (1) ->
+"C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj" (default target) (2) ->
+(PrepareForBuild target) -> 
+  C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(463,5): error MSB8020: The build tools for v141_xp (Platform Toolset = 'v141_xp') cannot be found. To build using the v141_xp build tools, please install v141_xp build tools.  Alternatively, you may upgrade to the current Visual Studio tools by selecting the Project menu or right-click the solution, and then selecting "Retarget solution". [C:\Users\NIVED\Desktop\xp_send\XPSender\XPSender.vcxproj]
+
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:00.26

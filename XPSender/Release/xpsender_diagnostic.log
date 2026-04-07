@@ -1,0 +1,89 @@
+[2026-04-06 21:30:56.133] [thread=main] [source=NI] [op=overlay.bind] Overlay UDP listener bound on port 9001.
+[2026-04-06 21:31:12.129] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 21:31:12.133] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 21:31:12.135] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 21:31:12.136] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 21:42:09.388] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 21:42:09.390] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 21:42:09.436] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 21:42:09.450] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-06 21:43:39.775] [thread=main] [source=NI] [op=overlay.bind] Overlay UDP listener bound on port 9001.
+[2026-04-06 21:43:42.845] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 21:43:42.847] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 21:43:42.848] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 21:43:42.848] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 21:43:46.650] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 21:43:46.651] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 21:43:46.696] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 21:43:46.697] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-06 21:43:52.699] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 21:43:52.699] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 21:43:52.699] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 21:43:52.699] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 21:43:53.027] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 21:43:53.027] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 21:43:53.027] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 21:43:53.027] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-06 21:43:54.192] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 21:43:54.192] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 21:43:54.192] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 21:43:54.194] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 21:44:48.204] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 21:44:48.204] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 21:44:48.239] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 21:44:48.239] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-06 21:49:18.168] [thread=main] [source=NI] [op=overlay.bind] Overlay UDP listener bound on port 9001.
+[2026-04-06 21:49:28.296] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 21:49:28.297] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 21:49:28.298] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 21:49:28.299] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 21:49:46.367] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 21:49:46.368] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 21:49:46.400] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 21:49:46.401] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-06 21:49:52.189] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 21:49:52.191] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 21:49:52.192] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 21:49:52.192] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 21:51:27.342] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 21:51:27.343] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 21:51:27.376] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 21:51:27.380] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-06 21:54:57.255] [thread=main] [source=NI] [op=overlay.bind] Overlay UDP listener bound on port 9001.
+[2026-04-06 21:55:06.391] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 21:55:06.392] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 21:55:06.393] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 21:55:06.394] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 21:56:11.361] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 21:56:11.362] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 21:56:11.383] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 21:56:11.389] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-06 21:59:35.017] [thread=main] [source=NI] [op=overlay.bind] Overlay UDP listener bound on port 9001.
+[2026-04-06 21:59:38.367] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 21:59:38.368] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 21:59:38.369] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 21:59:38.369] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 21:59:50.447] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 21:59:50.448] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 21:59:50.487] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 21:59:50.488] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-06 21:59:55.945] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 21:59:55.945] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 21:59:55.955] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 21:59:55.955] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 22:00:57.558] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 22:00:57.558] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 22:00:57.578] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 22:00:57.578] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-06 22:09:38.305] [thread=main] [source=NI] [op=overlay.bind] Overlay UDP listener bound on port 9001.
+[2026-04-06 22:09:45.719] [thread=main] [source=NI] [op=start.begin] Start requested.
+[2026-04-06 22:09:45.729] [thread=main] [source=NI] [op=ni.open] [code=-1074360282] IMAQdxOpenCamera failed.
+[2026-04-06 22:09:49.227] [thread=main] [source=Simulator] [op=start.begin] Start requested.
+[2026-04-06 22:09:49.227] [thread=capture] [source=Simulator] [op=capture.start] Capture thread started.
+[2026-04-06 22:09:49.227] [thread=send] [source=Simulator] [op=send.start] Send thread started.
+[2026-04-06 22:09:49.227] [thread=main] [source=Simulator] [op=start.complete] ThreadedSender started.
+[2026-04-06 22:10:58.198] [thread=main] [source=Simulator] [op=stop.begin] Stop requested.
+[2026-04-06 22:10:58.198] [thread=send] [source=Simulator] [op=send.stop] Send thread stopped.
+[2026-04-06 22:10:58.225] [thread=capture] [source=Simulator] [op=capture.stop] Capture thread stopped.
+[2026-04-06 22:10:58.225] [thread=main] [source=Simulator] [op=stop.complete] ThreadedSender stopped.
+[2026-04-07 23:29:38.370] [thread=main] [source=NI] [op=overlay.bind] Overlay UDP listener bound on port 9001.
